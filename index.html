@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Steadfast Stallions FC — Community Football, Bengaluru</title>
+<meta name="description" content="A community of football enthusiasts getting back on the pitch. Join weekly 5v5 and 7v7 matches in Bengaluru — no experience gap too long.">
+
+<meta property="og:title" content="Steadfast Stallions FC">
+<meta property="og:description" content="A community of football enthusiasts getting back on the pitch, one match at a time.">
+<meta property="og:image" content="assets/logo.png">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="assets/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================= NAVBAR ============================= -->
+<header class="navbar">
+  <div class="container">
+    <a href="index.html#home" class="brand">
+      <img src="assets/logo.png" alt="Steadfast Stallions FC crest">
+      <span>
+        Stallions FC
+        <span class="est">Est. <span data-club-founded>2023</span> · Bengaluru</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#home" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="weekly-schedule.html">Schedule</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-toggle" aria-expanded="false">
+          Booking
+          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="how-to-book.html">How to Book a Slot</a>
+          <a href="cancellations-refunds.html">Cancellations &amp; Refunds</a>
+        </div>
+      </div>
+
+      <a href="rules.html">Rules</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="community.html">Community</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-primary nav-cta-mobile" href="how-to-book.html">Find a slot</a>
+    </nav>
+
+    <a class="btn btn-primary nav-cta" href="how-to-book.html">Find a slot</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+
+<main>
+
+  <!-- ============================= HOME / HERO ============================= -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-copy">
+        <div class="hero-eyebrow"><span class="dot"></span> Slots open for this week's matches</div>
+        <h1>Get back on the pitch. <span class="accent">With your people.</span></h1>
+        <p class="hero-lede">
+          Steadfast Stallions FC is a community of football enthusiasts in Bengaluru
+          picking the game back up after a long gap — regular 5v5 and 7v7 matches,
+          no trials, no judgement, just good football and better company.
+        </p>
+        <div class="hero-actions">
+          <a href="weekly-schedule.html" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            See this week's schedule
+          </a>
+          <a href="#" data-whatsapp-link target="_blank" rel="noopener" class="btn btn-ghost-light">
+            Join WhatsApp community
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>8</strong><span>Matches a week</span></div>
+          <div class="stat"><strong>5v5 &amp; 7v7</strong><span>Match formats</span></div>
+          <div class="stat"><strong>2023</strong><span>Est. Bengaluru</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="teamsheet-card">
+          <div class="teamsheet-card__head">
+            <span class="label">Next up</span>
+            <span class="when">Wed · 8:00 PM</span>
+          </div>
+          <div class="kit-grid" data-hero-kit-grid></div>
+          <div class="teamsheet-card__legend">
+            <span><i class="swatch paid"></i>Paid</span>
+            <span><i class="swatch pending"></i>Pending</span>
+            <span><i class="swatch open"></i>Open</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= ABOUT TEASER ============================= -->
+  <section class="about section-pad">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-copy">
+          <div class="eyebrow">About us</div>
+          <h2>Football doesn't need to wait for "getting fit first."</h2>
+          <p>
+            Most of us played growing up, then life happened — work, moves, long gaps
+            where the boots stayed in the cupboard. Steadfast Stallions FC exists for
+            exactly that person: someone who wants to play again, regularly, with
+            people who show up for the same reason.
+          </p>
+          <p>
+            We're not a league and we're not trying to be competitive football.
+            We're a standing community that books the turf, splits into fair teams,
+            and plays — up to eight games a week. You turn up, you play, you leave
+            lighter than you came.
+          </p>
+          <div class="crest-badge">
+            <img src="assets/logo.png" alt="Steadfast Stallions FC crest">
+            <div class="est-text">
+              <strong data-club-name>Steadfast Stallions FC</strong>
+              <span>Community-run · Established 2023 · Bengaluru</span>
+            </div>
+          </div>
+          <div class="hero-actions" style="margin-top:1.5rem;">
+            <a href="about.html" class="btn btn-secondary">Read our full story</a>
+          </div>
+        </div>
+
+        <div class="value-list">
+          <div class="value-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-7.4 7-12a7 7 0 1 0-14 0c0 4.6 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg></div>
+            <div>
+              <h4>Community-first, always</h4>
+              <p>Decisions get made for the group's long-term enjoyment, not to maximize revenue.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div>
+              <h4>Fair teams, every match</h4>
+              <p>Dark shirts vs light shirts, balanced by whoever's organising that day — not by who you know.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+            <div>
+              <h4>Up to eight games a week</h4>
+              <p>Weekday 5v5 evenings, weekend mornings, and bigger 7v7 run-outs on Saturday and Sunday.</p>
+            </div>
+          </div>
+          <div class="value-item">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.4 8.4 0 0 1-13 7L3 20l1.5-5A8.4 8.4 0 1 1 21 11.5Z"/></svg></div>
+            <div>
+              <h4>No commitment, no guilt</h4>
+              <p>Play the weeks you can. Skip the ones you can't. The group carries on either way.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= HOW IT WORKS ============================= -->
+  <section class="how section-pad">
+    <div class="container">
+      <div class="section-head center">
+        <div class="eyebrow" style="justify-content:center;">How it works</div>
+        <h2>From "I should play again" to kickoff</h2>
+        <p>Mostly on WhatsApp and Playo. No app to download, no account to create.</p>
+      </div>
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-no">01</div>
+          <h4>Join the community</h4>
+          <p>Hop into the WhatsApp group and fill the one-time community interest form so we know a bit about you.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-no">02</div>
+          <h4>Watch for Sunday night</h4>
+          <p>Every Sunday night, the coming week's games go up in the group as private Playo links.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-no">03</div>
+          <h4>React &amp; wait for the list</h4>
+          <p>React with a '+' to show interest. Three hours later, the initial list is drawn up.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-no">04</div>
+          <h4>Pay &amp; you're confirmed</h4>
+          <p>If you're on the list, pay via UPI and send your Playo join request. Once confirmed, just show up.</p>
+        </div>
+      </div>
+      <div class="hero-actions" style="justify-content:center; margin-top:2.5rem;">
+        <a href="how-to-book.html" class="btn btn-primary">Read the full booking process</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SCHEDULE TEASER ============================= -->
+  <section class="fixtures section-pad" id="schedule">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Play a game</div>
+        <h2>Games, most days of the week</h2>
+        <p>
+          Weekday evenings for a quick 5v5, weekend mornings for more 5v5, and
+          bigger 7v7 run-outs on Saturday and Sunday evenings.
+          <a href="weekly-schedule.html" style="color:var(--c-blue); text-decoration:underline; font-weight:600;">See the full weekly schedule →</a>
+        </p>
+      </div>
+
+      <div class="hub-links">
+        <a href="how-to-book.html" class="hub-link-card">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.2-.7.9-.9 1.1-.2.2-.3.2-.6.1-.8-.4-1.6-.9-2.3-1.6-.6-.6-1.1-1.3-1.6-2.1-.1-.2 0-.4.1-.5.2-.2.5-.5.7-.8.2-.2.2-.4.1-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1.1 1.6-1.1 2.5.1 1.1.5 2.2 1.2 3.2 1.4 2 3.2 3.6 5.4 4.5 2.6 1.1 2.6.7 3.1.6.5-.1 1.6-.7 1.8-1.4.2-.7.2-1.3.1-1.4-.1-.1-.2-.2-.4-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          </div>
+          <h4>How to book a slot</h4>
+          <p>
+            Games go up in the WhatsApp group every Sunday night as Playo links.
+            React with a '+', wait for the list, then pay to lock in your spot —
+            here's the full step-by-step process.
+          </p>
+          <span class="cta-arrow">
+            Read the full process
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+        <a href="cancellations-refunds.html" class="hub-link-card variant-red">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          </div>
+          <h4>Cancellations &amp; refunds</h4>
+          <p>
+            Plans change. See exactly what happens — and what you're owed — if a
+            game gets cancelled by us, or if you need to drop out of one you've
+            already paid for.
+          </p>
+          <span class="cta-arrow">
+            See the full policy
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= COMMUNITY + CONTACT TEASER ============================= -->
+  <section class="community section-pad" id="community">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Community</div>
+        <h2>Two things to do before your first match</h2>
+        <p>Takes less than five minutes combined, and makes everything else run smoother.</p>
+      </div>
+
+      <div class="community-grid">
+        <div class="community-card whatsapp">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.2-.7.9-.9 1.1-.2.2-.3.2-.6.1-.8-.4-1.6-.9-2.3-1.6-.6-.6-1.1-1.3-1.6-2.1-.1-.2 0-.4.1-.5.2-.2.5-.5.7-.8.2-.2.2-.4.1-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1.1 1.6-1.1 2.5.1 1.1.5 2.2 1.2 3.2 1.4 2 3.2 3.6 5.4 4.5 2.6 1.1 2.6.7 3.1.6.5-.1 1.6-.7 1.8-1.4.2-.7.2-1.3.1-1.4-.1-.1-.2-.2-.4-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          </div>
+          <h3>Join the WhatsApp group</h3>
+          <p>
+            This is where match days get announced, slots get claimed, and last-minute
+            "anyone free tonight?" calls happen. It's also the fastest way to reach the
+            admin to pay for and confirm your slot.
+          </p>
+          <a href="#" data-whatsapp-link target="_blank" rel="noopener" class="btn btn-primary btn-block">
+            Join the group
+          </a>
+        </div>
+
+        <div class="community-card form">
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+          </div>
+          <h3>Fill the community interest form</h3>
+          <p>
+            A short, one-time form so we know a bit about you before your first game.
+            You can fill it out on our Contact page.
+          </p>
+          <a href="contact.html" class="btn btn-secondary btn-block">Go to the interest form</a>
+        </div>
+      </div>
+
+      <div class="hero-actions" style="justify-content:center; margin-top:2.5rem;">
+        <a href="community.html" class="btn btn-ghost-light" style="color:var(--c-blue-dark); border-color:var(--c-blue-dark);">See Instagram &amp; club jerseys</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Steadfast Stallions FC crest">
+        <div>
+          <strong data-club-name>Steadfast Stallions FC</strong>
+          <span>Community football · Bengaluru · Est. <span data-club-founded>2023</span></span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Explore</h5>
+          <a href="about.html">About</a>
+          <a href="weekly-schedule.html">Weekly schedule</a>
+          <a href="how-to-book.html">How to book a slot</a>
+          <a href="cancellations-refunds.html">Cancellations &amp; refunds</a>
+          <a href="rules.html">Rules of play</a>
+          <a href="faqs.html">FAQs</a>
+          <a href="community.html">Community</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <a href="#" data-whatsapp-link target="_blank" rel="noopener">WhatsApp group</a>
+          <a href="#" data-contact-instagram target="_blank" rel="noopener">Instagram</a>
+          <a href="#" data-contact-email-link>Email us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; <span data-club-founded>2023</span>–2026 Steadfast Stallions FC. Built by the community, for the community.</span>
+      <span>Regular football, no pressure.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp CTA -->
+<a href="#" data-whatsapp-link target="_blank" rel="noopener" class="whatsapp-float" aria-label="Join WhatsApp community">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1-.2.2-.7.9-.9 1.1-.2.2-.3.2-.6.1-.8-.4-1.6-.9-2.3-1.6-.6-.6-1.1-1.3-1.6-2.1-.1-.2 0-.4.1-.5.2-.2.5-.5.7-.8.2-.2.2-.4.1-.6-.1-.2-.7-1.6-.9-2.1-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.7-1.1 1.6-1.1 2.5.1 1.1.5 2.2 1.2 3.2 1.4 2 3.2 3.6 5.4 4.5 2.6 1.1 2.6.7 3.1.6.5-.1 1.6-.7 1.8-1.4.2-.7.2-1.3.1-1.4-.1-.1-.2-.2-.4-.3Z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+  <span class="text">Join the group</span>
+</a>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
